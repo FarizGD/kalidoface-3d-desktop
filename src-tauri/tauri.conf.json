@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Kalidoface 3D Desktop",
+  "version": "0.1.0",
+  "identifier": "io.github.farizgd.kalidoface3d.desktop",
+  "build": {
+    "frontendDist": "../docs"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Kalidoface 3D Desktop",
+        "width": 1280,
+        "height": 720,
+        "minWidth": 640,
+        "minHeight": 360,
+        "resizable": true,
+        "fullscreen": false,
+        "decorations": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi"],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      }
+    }
+  }
+}
